@@ -1,0 +1,14 @@
+# Local (.pem) keys - SANGAT PENTING
+
+keyPair_*
+
+# Terraform local state and modules
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+*.pem
+.DS_Store
+
+# OS files
+.DS_Store
